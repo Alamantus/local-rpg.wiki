@@ -1,6 +1,6 @@
 # Frequently Asked Questions
 
-**Q.** Where are files I add to the app located?
+**Q.** Where are files I add to the app located?  
 **A.** All served files are placed in the directory you run `local-rpg` from in the `resources/asar.unpacked/build/files` directory, or something like that. Gotta double check. 🤔
 
 **Q.** Can I set up a custom domain like `rpg.local` for players to access the host session?  
